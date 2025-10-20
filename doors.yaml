@@ -1,0 +1,52 @@
+doors:
+  - position: [1, 16]  # 在 maze 中的位置
+    puzzle: "image/puzzle1_image.png"  # 谜题图片路径
+    answer: "6"  # 答案
+  - position: [3, 15]
+    puzzle: "image/puzzle2.png"
+    answer: "5"
+  - position: [3,7]
+    puzzle: "image/bubble3.png"
+    answer: "42"
+  - position: [3,3]
+    puzzle: "image/puzzle7.png"
+    answer: "273"
+  - position: [5,10]
+    puzzle: "image/puzzle3.png"
+    answer: "51"
+  - position: [8,9]
+    puzzle: "image/puzzle4.png"
+    answer: "TO INFINITY AND BEYOND"
+  - position: [8,6]
+    puzzle: "image/puzzle8.png"
+    answer: "9"
+  - position: [10,2]
+    puzzle: "image/puzzle9.png"
+    answer: "green"
+  - position: [10,13]
+    puzzle: "image/puzzle10.png"
+    answer: "2024"
+  - position: [11,6]
+    puzzle: "image/puzzle6.png"
+    answer: "273"
+  - position: [12,9]
+    puzzle: "image/puzzle11.png"
+    answer: "step into the last frontier of the universe"
+  - position: [13,3]
+    puzzle: "image/puzzle12.png"
+    answer: "d"
+  - position: [14,8]
+    puzzle: "image/puzzle13.png"
+    answer: "b"
+  - position: [15,11]
+    puzzle: "image/puzzle14.png"
+    answer: "6985"
+  - position: [15,2]
+    puzzle: "image/puzzle15.png"
+    answer: "da"
+  - position: [0,16]
+    puzzle: "image/bubble2.png"
+    answer: "4739"
+  - position: [17,0]
+    puzzle: "image/bubble4.png"
+    answer: "6"

@@ -1,0 +1,128 @@
+npcs:
+  npc1:
+    name: "youlika"
+    dialogue_tree:
+      start:
+        text: "你好，欢迎来到二基楼！"
+        options:
+          - text: "你好!"
+            next: "hello"
+          - text: "你是谁?"
+            next: "nam"
+          - text: "二基楼的出口在哪?"
+            next: "exit"
+      hello:
+        text: "你好!"
+        options:
+          - text: "你是谁?"
+            next: "nam"
+          - text: "你在这里做什么?"
+            next: "doing"
+          - text: "你旁边的房间里有什么?"
+            next: "doing"
+      nam:
+        text: "我叫youlika"
+        options:
+          - text: "你在这里做什么?"
+            next: "doing"
+          - text: "二基楼的出口在哪?"
+            next: "exit"
+          - text: "你旁边的房间里有什么?"
+            next: "doing"
+      exit:
+        text: "二基楼的出口应该和入口在一条对角线上，你可以试着找找看."
+        options:
+          - text: "你在这里做什么?"
+            next: "doing"
+          - text: "你旁边的房间里有什么?"
+            next: "doing"
+      doing:
+        text: "旁边是我们协会的图书馆，我是来守馆的"
+        options:
+          - text: "我能进去吗?"
+            next: "ye"
+          - text: "门锁住了，请问门上的密码是多少?"
+            next: "answer"
+      ye:
+        text: "当然，我们欢迎任何人"
+        options:
+          - text: "门锁住了，请问门上的密码是多少?"
+            next: "answer"
+      answer:
+        text: "是宇宙的终极答案哦"
+        options:
+          - text: "好的，我知道了."
+            next: "end"
+          - text: "那是什么?"
+            next: "search"
+      search:
+        text: "在《银河系漫游指南》中可以找到答案哦，尝试搜索一下吧."
+        options:
+          - text: "好的，我知道了."
+            next: "end"
+      end:
+        text: "玩的开心"
+        options: []
+    state: "start"
+  npc2:
+    dialogue_tree:
+      start:
+        text: "你好"
+        options:
+          - text: "你好"
+            next: "hello"
+          - text: "死亡笔记说话了！"
+            next: "every"
+      every:
+        text: "在幻协一切皆有可能。"
+        options: 
+          - text: "我想借书"
+            next: "rent"
+      hello:
+        text: "有什么事吗？"
+        options:
+          - text: "我想借书"
+            next: "rent"
+          - text: "随便看看"
+            next: "end"
+      rent:
+        text: "想借书需要在我上面签名哦，你真的这么想的吗？"
+        options:
+          - text: "这有什么书？"
+            next: "book"
+      book:
+        text: "有一本刚捡回来的《基础装备操作手册》"
+        options: 
+          - text: "里面讲了什么？"
+            next: "use"
+          - text: "太好了我正需要它"
+            next: "np"
+      np:
+        text: "暂不外借"
+        options:
+          - text: "里面讲了什么？"
+            next: "use"
+      use:
+        text: "关于一些装备的特性与使用方法"
+        options:
+          - text: "能聊聊吗？"
+            next: "rinky"
+          - text: "我知道了，再见"
+            next: "end"
+      rinky:
+        text: "其中有一个叫林奇护盾的防御性装备，能够有效防住激光武器、中子羽流与反物质弹药的攻击"
+        options: 
+          - text: "还有吗？"
+            next: "drone"
+          - text: "我知道了，再见"
+            next: "end"
+      drone:
+        text: "有个叫脉冲炸弹的玩意儿，专门对付无人机集群的攻击。"
+        options: 
+          - text: "谢谢你"
+            next: "end"
+      end:
+        text: "玩的开心"
+        options: []
+    state: "start"
+        
